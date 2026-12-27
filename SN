@@ -1,4 +1,9 @@
-1、找到片源；可以到https://homenet6.github.io/list.txt去找。
-2、建一个TXT文件，把片源复制过来；
-3、把该TXT文件上传到本目录；
-4、到骆驼TV等客户端修正片源地址。
+
+*MUSE打造通道：
+- DIYP：   https://tv.oyd530.de5.net/diyp.txt
+- OK影视： https://tv.oyd530.de5.net/ok.json
+-MYTV:    https://tv.oyd530.de5.net/diyp.m3u
+
+手机 iPad 在外面直接填这两个，不用翻墙不用绕 N1。
+tt 仓库里的 cyztv2026.txt 在 GitHub 改完，MUSE通道和N1源自动跟着新。
+OK 源也自动同步上游。
