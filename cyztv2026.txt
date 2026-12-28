@@ -43,6 +43,7 @@ CYZ-卫视,#genre#
 CYZ-地方台,#genre#
 南宁新闻综合,https://hls.nntv.cn/nnlive/XWZH_24.m3u8
 南宁文旅生活,https://hls.nntv.cn/nnlive/WLSH_24.m3u8
+CYZ-TEST,#genre#
 CYZ-电影,#genre#
 年会不能停,https://v.cdnlz12.com/20240213/11558_cbd7e265/2000k/hls/mixed.m3u8
 长安三万里,https://cdn1.ryplay1.com/20240906/6874_f6807198/index.m3u8
